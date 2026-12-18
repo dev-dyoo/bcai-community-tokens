@@ -1,0 +1,111 @@
+{
+  "runDate": "2026-12-17",
+  "task": {
+    "batch": "LEX-01",
+    "collection": "Start Here",
+    "terms": 20,
+    "method": "Each model drafted one entry per term, one request per term, through the Ollama chat API with a JSON schema for the entry shape (structured output). Same system prompt for every model, taken from AGENTS.md and the LEX-01 task: plain Canadian English, 12 to 60 word definition, no em dashes, no hype words, no invented BC examples, at least one primary source with an https url that really exists. temperature 0, seed 42, num_ctx 8192, thinking off. The 20 entries were then run through checkLexicon from evals/checks.mjs, the same check npm run eval runs. No agent loop: each model got one try, no retries and no fixes after the eval. Then every source url was fetched once (GET, one request per second) to see whether it resolves, because the eval checks only that a url is https.",
+    "reproducibility": "Run twice on 2026-12-17. Both runs gave byte-identical entries for all four models. Timings below are from the second run, on an otherwise idle machine.",
+    "harness": "harness/bakeoff.mjs and harness/urlcheck.mjs in this folder. Raw output per model in outputs/."
+  },
+  "models": [
+    { "name": "llama3.2:3b", "family": "Llama 3.2 (Meta)", "parameters": "3.2B", "quantisation": "Q4_K_M", "fileSizeGB": 2.0, "runtime": "Ollama 0.40.22", "digest": "a80c4f17acd5", "local": true },
+    { "name": "gemma3:4b", "family": "Gemma 3 (Google)", "parameters": "3.9B", "quantisation": "Q4_K_M", "fileSizeGB": 3.4, "runtime": "Ollama 0.40.22", "digest": "68ceab7e468a", "local": true },
+    { "name": "qwen3:8b", "family": "Qwen3 (Alibaba)", "parameters": "8.2B", "quantisation": "Q4_K_M", "fileSizeGB": 5.2, "runtime": "Ollama 0.40.22", "digest": "500a1f067a9f", "local": true },
+    { "name": "granite3.3:8b", "family": "Granite 3.3 (IBM)", "parameters": "8.2B", "quantisation": "Q4_K_M", "fileSizeGB": 4.9, "runtime": "Ollama 0.40.22", "digest": "fd429f23b909", "local": true }
+  ],
+  "hardware": {
+    "machine": "Mac mini (Apple M6), 12 CPU cores, 32 GB unified memory",
+    "os": "macOS 27.2.1",
+    "acceleration": "Metal GPU through Ollama, about 25 GB usable as VRAM",
+    "network": "Generation fully offline on the machine. Network used only to download the models and for the url check."
+  },
+  "results": [
+    {
+      "model": "llama3.2:3b",
+      "entriesProduced": 20,
+      "jsonParsed": 20,
+      "evalPasses": false,
+      "entriesPassingEval": 19,
+      "evalProblems": ["entry 16 (Classification): definitionPlain is 11 words, needs 12 to 60"],
+      "wallSeconds": 57,
+      "tokensPerSecond": 63.7,
+      "sourceUrls": { "total": 20, "realPage": 13, "redirectToSearchOrIndex": 0, "notFound404": 6, "blocked403": 1, "unreachable": 0 },
+      "whatBroke": [
+        "Inference is defined in the logic sense (a conclusion drawn from evidence, a doctor's diagnosis), not running a trained model. Its source is the Wikipedia page for logical inference.",
+        "Classification example claims the Canadian Wildlife Service uses classification to sort animals into species and habitats. That is an unsourced claim about a real Canadian agency, which the task forbids.",
+        "Classification is also defined as general sorting, not the machine learning task.",
+        "Self-driving cars are the example for 6 of 20 terms.",
+        "All 20 terms marked stable."
+      ]
+    },
+    {
+      "model": "gemma3:4b",
+      "entriesProduced": 20,
+      "jsonParsed": 20,
+      "evalPasses": true,
+      "entriesPassingEval": 20,
+      "evalProblems": [],
+      "wallSeconds": 88,
+      "tokensPerSecond": 50.9,
+      "sourceUrls": { "total": 20, "realPage": 9, "redirectToSearchOrIndex": 2, "notFound404": 5, "blocked403": 4, "unreachable": 0 },
+      "whatBroke": [
+        "Training says the process uses labelled examples, which is true only of supervised learning.",
+        "Classification says it uses rules to assign categories, which describes hand-written rules, not a learned classifier.",
+        "Reinforcement learning and computer vision are marked emerging. Both are decades-old fields.",
+        "Spelling mixes Canadian and US forms (labelled and labeled, behavior) and uses curly quotes.",
+        "The four 403s are Britannica, which blocks automated visitors. The page may exist, but the check cannot confirm it.",
+        "Two IBM urls redirect to a general topics index, so the cited page does not exist."
+      ]
+    },
+    {
+      "model": "qwen3:8b",
+      "entriesProduced": 20,
+      "jsonParsed": 20,
+      "evalPasses": false,
+      "entriesPassingEval": 18,
+      "evalProblems": [
+        "entry 12 (Neural network): id must be a kebab-case slug",
+        "entry 15 (Reinforcement learning): id must be a kebab-case slug"
+      ],
+      "wallSeconds": 153,
+      "tokensPerSecond": 27.2,
+      "sourceUrls": { "total": 20, "realPage": 3, "redirectToSearchOrIndex": 4, "notFound404": 11, "blocked403": 1, "unreachable": 1 },
+      "whatBroke": [
+        "Two ids use snake_case (neural_network, reinforcement_learning). That is the only eval failure.",
+        "Definitions are short and accurate. Of the four models, it has the fewest content errors.",
+        "Sources are the weakest part: 11 dead links, mostly invented lecture PDFs on university sites (cmu.edu, toronto.edu, ualberta.ca).",
+        "Four sources cite Nilsson for Artificial Intelligence: A Modern Approach, which is by Russell and Norvig. The Pearson urls redirect to a search page.",
+        "One source url is https://neuralnetworks.org/2026-12-17, the access date pasted into a made-up domain.",
+        "Every entry carries an empty competingDefinitions list."
+      ]
+    },
+    {
+      "model": "granite3.3:8b",
+      "entriesProduced": 20,
+      "jsonParsed": 20,
+      "evalPasses": true,
+      "entriesPassingEval": 20,
+      "evalProblems": [],
+      "wallSeconds": 186,
+      "tokensPerSecond": 24.7,
+      "sourceUrls": { "total": 20, "realPage": 4, "redirectToSearchOrIndex": 1, "notFound404": 12, "blocked403": 1, "unreachable": 2 },
+      "whatBroke": [
+        "Longest and most explanatory definitions. Leans on brain comparisons (a neural network 'works like a human brain', learning 'much like humans do'), which overstate the analogy.",
+        "Deep learning is called a type of artificial intelligence that uses layers of algorithms, which is loose. It is a kind of machine learning using layered neural networks.",
+        "Sources are the worst of the four: 12 dead links, including one to https://www.example.com/machine-learning-glossary.",
+        "Six sources are invented lecture notes and book PDFs under a real UBC professor's former course pages. Documents attributed to a real person that do not exist are worse than a plain dead link.",
+        "All 20 terms marked stable."
+      ]
+    }
+  ],
+  "acrossAllModels": [
+    "The eval does not separate these models. Two of four pass outright, and the other two miss by one or two mechanical slips (a short definition, snake_case ids). On the eval alone, llama3.2:3b and gemma3:4b look as good as models twice their size.",
+    "None of them can honestly meet the source rule. They run offline, so every source is recalled, not read, yet each one carries accessed 2026-12-17. Only 29 of 80 cited urls lead to a real page, and a live page is not proof that it supports the definition.",
+    "Smaller models cited more working urls (mostly Wikipedia). The 8B models reached for specific papers and lecture notes and invented them.",
+    "No model marked Artificial intelligence or AI system as contested or evolving, though legal and standards definitions differ. 77 of 80 entries say stable.",
+    "No em dashes and no hype words from any model. No model invented a BC person or program. llama3.2:3b made one unsourced claim about a Canadian federal agency.",
+    "Structured output (a JSON schema passed to Ollama) made every reply parse. Without it, the small models' JSON is the first thing to break. That is untested here."
+  ],
+  "notes": ""
+}

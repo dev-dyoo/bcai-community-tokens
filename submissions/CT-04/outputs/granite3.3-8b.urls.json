@@ -1,0 +1,122 @@
+[
+  {
+    "term": "Artificial intelligence",
+    "url": "https://www.britannica.com/technology/artificial-intelligence",
+    "status": 403,
+    "finalUrl": "https://www.britannica.com/technology/artificial-intelligence"
+  },
+  {
+    "term": "AI System",
+    "url": "https://www.cs.ubc.ca/~murphyk/Bayes/book.html",
+    "status": 404,
+    "finalUrl": "https://www.cs.ubc.ca/~murphyk/Bayes/book.html"
+  },
+  {
+    "term": "Algorithm",
+    "url": "https://en.wikipedia.org/wiki/Algorithm_(computer_science)",
+    "status": 404,
+    "finalUrl": "https://en.wikipedia.org/wiki/Algorithm_(computer_science)"
+  },
+  {
+    "term": "Model",
+    "url": "https://www.oreilly.com/library/view/machine-learning-glossary/9781492041822/",
+    "status": 404,
+    "finalUrl": "https://www.oreilly.com/library/view/machine-learning-glossary/9781492041822/"
+  },
+  {
+    "term": "Data",
+    "url": "https://en.oxforddictionaries.com/definition/data",
+    "status": 200,
+    "finalUrl": "https://languages.oup.com/"
+  },
+  {
+    "term": "Training",
+    "url": "https://www.cs.ubc.ca/~murphyk/Teaching/CMPT732-Fall06/LectureNotes/lecture10.pdf",
+    "status": 404,
+    "finalUrl": "https://www.cs.ubc.ca/~murphyk/Teaching/CMPT732-Fall06/LectureNotes/lecture10.pdf"
+  },
+  {
+    "term": "Inference",
+    "url": "https://www.cs.ubc.ca/~murphyk/Teaching/CMPT732-Fall06/readings/Murphy-Machine-Learning-Book.pdf",
+    "status": 404,
+    "finalUrl": "https://www.cs.ubc.ca/~murphyk/Teaching/CMPT732-Fall06/readings/Murphy-Machine-Learning-Book.pdf"
+  },
+  {
+    "term": "Prediction",
+    "url": "https://www.cs.ubc.ca/~murphyk/Teaching/CMPT732-Fall06/lecture3.pdf",
+    "status": 0,
+    "error": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  {
+    "term": "Automation",
+    "url": "https://en.oxforddictionaries.com/definition/automation",
+    "status": 0,
+    "error": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  {
+    "term": "Machine learning",
+    "url": "https://www.oreilly.com/ideas/a-simple-explanation-of-machine-learning",
+    "status": 404,
+    "finalUrl": "https://www.oreilly.com/ideas/a-simple-explanation-of-machine-learning"
+  },
+  {
+    "term": "Deep learning",
+    "url": "https://www.britannica.com/technology/deep-learning",
+    "status": 404,
+    "finalUrl": "https://www.britannica.com/technology/deep-learning"
+  },
+  {
+    "term": "Neural network",
+    "url": "https://www.deeplearningbook.org/",
+    "status": 200,
+    "finalUrl": "https://www.deeplearningbook.org/"
+  },
+  {
+    "term": "Supervised learning",
+    "url": "https://www.cs.ubc.ca/~murphyk/Teaching/CMPT732-Fall06/Literature/Murphy-Machine-Learning-Book.pdf",
+    "status": 404,
+    "finalUrl": "https://www.cs.ubc.ca/~murphyk/Teaching/CMPT732-Fall06/Literature/Murphy-Machine-Learning-Book.pdf"
+  },
+  {
+    "term": "Unsupervised learning",
+    "url": "https://www.cs.ubc.ca/~murphyk/Teaching/CMPT732-Fall07/LectureNotes/lecture10.pdf",
+    "status": 404,
+    "finalUrl": "https://www.cs.ubc.ca/~murphyk/Teaching/CMPT732-Fall07/LectureNotes/lecture10.pdf"
+  },
+  {
+    "term": "Reinforcement learning",
+    "url": "https://web.stanford.edu/~abdi/cs221/handouts/reinforcement.pdf",
+    "status": 404,
+    "finalUrl": "https://web.stanford.edu/~abdi/cs221/handouts/reinforcement.pdf"
+  },
+  {
+    "term": "Classification",
+    "url": "https://www.example.com/machine-learning-glossary",
+    "status": 404,
+    "finalUrl": "https://www.example.com/machine-learning-glossary"
+  },
+  {
+    "term": "Regression",
+    "url": "https://web.stanford.edu/~hastie/Papers/ESLII_print_7.pdf",
+    "status": 404,
+    "finalUrl": "https://hastie.su.domains/Papers/ESLII_print_7.pdf"
+  },
+  {
+    "term": "Computer vision",
+    "url": "https://www.britannica.com/technology/computer-vision",
+    "status": 200,
+    "finalUrl": "https://www.britannica.com/technology/computer-vision"
+  },
+  {
+    "term": "Natural Language Processing",
+    "url": "https://www.ibm.com/topics/natural-language-processing",
+    "status": 200,
+    "finalUrl": "https://www.ibm.com/think/topics/natural-language-processing"
+  },
+  {
+    "term": "AI Product",
+    "url": "https://www.cs.ubc.ca/~murphyk/Bayes/bnintro.html",
+    "status": 200,
+    "finalUrl": "https://www.cs.ubc.ca/~murphyk/Bayes/bnintro.html"
+  }
+]

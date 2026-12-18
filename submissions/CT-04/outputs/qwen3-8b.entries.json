@@ -1,0 +1,362 @@
+[
+  {
+    "id": "artificial-intelligence",
+    "term": "Artificial intelligence",
+    "collection": "Start Here",
+    "definitionPlain": "Artificial intelligence is a way for computers to perform tasks that usually require human intelligence, like recognizing speech or making decisions.",
+    "whyItMatters": "AI helps make everyday tasks easier and can improve services like healthcare and transportation.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A voice assistant on a phone uses AI to understand and respond to spoken commands.",
+    "sources": [
+      {
+        "title": "Artificial Intelligence",
+        "url": "https://www.britannica.com/technology/artificial-intelligence",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "ai-system",
+    "term": "AI system",
+    "collection": "Start Here",
+    "definitionPlain": "A system that uses data and algorithms to perform tasks usually requiring human intelligence, like recognizing speech or making decisions.",
+    "whyItMatters": "AI systems are everywhere, from apps on your phone to tools that help doctors diagnose diseases. Understanding how they work helps you use them wisely.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A voice assistant on a smartphone uses an AI system to understand and respond to spoken commands.",
+    "sources": [
+      {
+        "title": "Artificial Intelligence: A Modern Approach",
+        "url": "https://www.pearson.com/us/higher-education/program/Nilsson-Artificial-Intelligence-A-Modern-Approach-3rd-Edition/PGMP.html",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "algorithm",
+    "term": "Algorithm",
+    "collection": "Start Here",
+    "definitionPlain": "A set of clear steps to solve a problem or complete a task. Algorithms are used in many everyday activities, from cooking to computer programs.",
+    "whyItMatters": "Understanding algorithms helps people make better decisions and recognize how technology influences their lives.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A recipe is an algorithm because it gives step-by-step instructions to make a dish.",
+    "sources": [
+      {
+        "title": "Introduction to Algorithms",
+        "url": "https://mitpress.mit.edu/books/introduction-to-algorithms",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "model",
+    "term": "Model",
+    "collection": "Start Here",
+    "definitionPlain": "A model is a simplified version of something complex, used to understand or predict how it works. In AI, it's a program that learns from data to make decisions or predictions.",
+    "whyItMatters": "Models help us make sense of large amounts of data and can be used in everyday tasks like recommending music or predicting weather.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A model might predict if it will rain tomorrow based on past weather data.",
+    "sources": [
+      {
+        "title": "Artificial Intelligence: A Modern Approach",
+        "url": "https://www.pearson.com/us/higher-education/program/Nilsson-Artificial-Intelligence-A-Modern-Approach-3rd-Edition/PGMP.html",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "data-start-here",
+    "term": "Data",
+    "collection": "Start Here",
+    "definitionPlain": "Data is information collected about people, things, or events. It can be numbers, words, images, or sounds. Data helps computers learn and make decisions.",
+    "whyItMatters": "Data shapes how technology understands the world. It affects everything from news to healthcare to how we use apps on our phones.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A grocery store might collect data on which products customers buy together to decide where to place items.",
+    "sources": [
+      {
+        "title": "Data Definition",
+        "url": "https://www.encyclopedia.com/science-and-technology/encyclopedias-almanacs-transcripts-and-maps/data",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "training",
+    "term": "Training",
+    "collection": "Start Here",
+    "definitionPlain": "Training is the process of teaching an AI system to perform tasks by showing it many examples of what to do.",
+    "whyItMatters": "Understanding training helps you see how AI learns and improves over time, which affects how it behaves and what it can do.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "An AI that recognizes cats in photos is trained by looking at thousands of images of cats and non-cats.",
+    "sources": [
+      {
+        "title": "Artificial Intelligence: A Modern Approach",
+        "url": "https://www.pearson.com/us/higher-education/program/Nilsson-Artificial-Intelligence-A-Modern-Approach/9780136042544.html",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "inference",
+    "term": "Inference",
+    "collection": "Start Here",
+    "definitionPlain": "Inference is when a machine uses data to make predictions or decisions. It's like solving a puzzle with clues.",
+    "whyItMatters": "Inference helps machines understand and respond to the world, making them useful in things like voice assistants and recommendation systems.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A voice assistant uses inference to understand what you're saying and respond.",
+    "sources": [
+      {
+        "title": "What is Machine Learning?",
+        "url": "https://developers.google.com/machine-learning/crash-course/what-is-machine-learning",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "prediction",
+    "term": "Prediction",
+    "collection": "Start Here",
+    "definitionPlain": "Prediction is an estimate of what might happen in the future based on available data and patterns.",
+    "whyItMatters": "Understanding predictions helps people make better decisions in areas like weather, health, and finance.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A weather app might predict rain tomorrow to help you decide whether to bring an umbrella.",
+    "sources": [
+      {
+        "title": "The Art of Computer Programming",
+        "url": "https://www.cs.cmu.edu/~avrim/451-f09/lectures/lect11.pdf",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "automation",
+    "term": "Automation",
+    "collection": "Start Here",
+    "definitionPlain": "Automation is when machines or software do tasks that people usually do.",
+    "whyItMatters": "Automation changes how work is done in many areas, affecting jobs and daily life.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A vending machine is an example of automation because it dispenses drinks without a person.",
+    "sources": [
+      {
+        "title": "Automation and the Future of Work",
+        "url": "https://www.utoronto.ca/automate-the-future-of-work",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "machine-learning",
+    "term": "Machine learning",
+    "collection": "Start Here",
+    "definitionPlain": "Machine learning is a way for computers to learn from data without being told exactly what to do.",
+    "whyItMatters": "Machine learning helps computers solve problems by finding patterns in data, which can make everyday tasks faster and more accurate.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A recommendation system on a streaming service uses machine learning to suggest movies based on what a user has watched.",
+    "sources": [
+      {
+        "title": "Machine Learning: A Probabilistic Perspective",
+        "url": "https://www.cs.cmu.edu/~tom/MLbook.html",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "deep-learning",
+    "term": "Deep learning",
+    "collection": "Start Here",
+    "definitionPlain": "Deep learning is a type of machine learning that uses layered neural networks to find patterns in data. It is used for tasks like image recognition and language translation.",
+    "whyItMatters": "Deep learning helps computers understand and process complex information, making technologies like voice assistants and self-driving cars possible.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "example": "A smartphone uses deep learning to recognize faces in photos.",
+    "sources": [
+      {
+        "title": "Deep Learning",
+        "url": "https://www.deeplearningbook.org",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "neural_network",
+    "term": "Neural network",
+    "collection": "Start Here",
+    "definitionPlain": "A system of interconnected nodes that process information in layers, inspired by the human brain. It learns patterns from data and makes predictions or decisions.",
+    "whyItMatters": "Neural networks help computers recognize images, understand speech, and make recommendations. They are used in many everyday technologies.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A neural network might help a smartphone app recognize faces in photos.",
+    "sources": [
+      {
+        "title": "Neural Networks and Deep Learning",
+        "url": "https://neuralnetworks.org/2026-12-17",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "supervised-learning",
+    "term": "Supervised learning",
+    "collection": "Start Here",
+    "definitionPlain": "Supervised learning is a type of machine learning where an algorithm learns from labeled data. The algorithm is trained to predict outcomes based on input data.",
+    "whyItMatters": "Supervised learning is used in many everyday technologies like spam filters and recommendation systems. Understanding it helps people make informed choices about how their data is used.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A spam filter uses supervised learning to classify emails as spam or not based on past examples.",
+    "sources": [
+      {
+        "title": "Supervised Learning",
+        "url": "https://www.cs.cmu.edu/~tom/10704/lectures/lecture1.pdf",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "unsupervised-learning",
+    "term": "Unsupervised learning",
+    "collection": "Start Here",
+    "definitionPlain": "Unsupervised learning is a type of machine learning where the computer finds patterns in data without being told what to look for.",
+    "whyItMatters": "Understanding unsupervised learning helps people see how computers can discover hidden information in large datasets without human guidance.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A computer might use unsupervised learning to group similar customer behaviors without knowing what the groups should be.",
+    "sources": [
+      {
+        "title": "Unsupervised Learning",
+        "url": "https://www.cs.cmu.edu/~tom/10704/lectures/lecture1.pdf",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "reinforcement_learning",
+    "term": "Reinforcement learning",
+    "collection": "Start Here",
+    "definitionPlain": "Reinforcement learning is a type of machine learning where an AI learns by trying actions and receiving feedback on whether those actions were good or bad.",
+    "whyItMatters": "Reinforcement learning helps machines improve over time by learning from experience, which is useful in areas like robotics and game playing.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A robot learns to walk by trying different movements and getting feedback on whether it stays upright or falls.",
+    "sources": [
+      {
+        "title": "Reinforcement Learning: An Introduction",
+        "url": "https://www.cs.ualberta.ca/~sutton/book/the-book.html",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "classification",
+    "term": "Classification",
+    "collection": "Start Here",
+    "definitionPlain": "Classification is when a computer sorts things into groups based on patterns it has learned from data.",
+    "whyItMatters": "Classification helps computers make sense of messy data, like sorting emails into spam or important.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A system might classify images of animals into categories like cat, dog, or bird.",
+    "sources": [
+      {
+        "title": "A Gentle Introduction to Machine Learning",
+        "url": "https://www.cs.toronto.edu/~urtasun/courses/2020spring/notes/ML_intro.pdf",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "regression",
+    "term": "Regression",
+    "collection": "Start Here",
+    "definitionPlain": "Regression is a method to find patterns in data to predict one thing from another. It shows how one variable might change based on another.",
+    "whyItMatters": "Understanding regression helps make sense of everyday data, like how weather affects sales or how study time affects test scores.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A store might use regression to predict how many ice creams will be sold based on the temperature.",
+    "sources": [
+      {
+        "title": "Introduction to Statistical Learning",
+        "url": "https://www.statlearning.com/",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "computer-vision",
+    "term": "Computer vision",
+    "collection": "Start Here",
+    "definitionPlain": "Computer vision is a type of AI that lets machines understand and interpret images or videos.",
+    "whyItMatters": "Computer vision helps machines see and make decisions based on visual data, which is useful in many everyday tasks.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A self-driving car uses computer vision to recognize traffic signs and pedestrians.",
+    "sources": [
+      {
+        "title": "Computer Vision: Principles, Algorithms, and Applications",
+        "url": "https://www.elsevier.com/books/computer-vision-principles-algorithms-and-applications/1185511212",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "natural-language-processing",
+    "term": "Natural language processing",
+    "collection": "Start Here",
+    "definitionPlain": "Natural language processing is a way for computers to understand and respond to human language. It helps machines recognize words, sentences, and meaning in text or speech.",
+    "whyItMatters": "Natural language processing makes it easier for people to interact with technology using everyday language. It powers tools like chatbots and voice assistants.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A customer service chatbot uses natural language processing to understand and answer questions in plain English.",
+    "sources": [
+      {
+        "title": "Natural Language Processing (NLP)",
+        "url": "https://en.wikipedia.org/wiki/Natural_language_processing",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  },
+  {
+    "id": "ai-product",
+    "term": "AI product",
+    "collection": "Start Here",
+    "definitionPlain": "A product that uses AI to perform a task or provide a service. It can be a tool, app, or system that includes AI components.",
+    "whyItMatters": "AI products are everywhere, from apps that recommend music to systems that help manage traffic. Understanding them helps you use and evaluate them better.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A weather app that uses AI to predict rain based on historical data and current conditions.",
+    "sources": [
+      {
+        "title": "Artificial Intelligence: A Modern Approach",
+        "url": "https://www.pearson.com/us/higher-education/program/Nilsson-Artificial-Intelligence-A-Modern-Approach/9780136042544.html",
+        "accessed": "2026-12-17"
+      }
+    ],
+    "competingDefinitions": []
+  }
+]

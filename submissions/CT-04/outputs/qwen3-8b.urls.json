@@ -1,0 +1,122 @@
+[
+  {
+    "term": "Artificial intelligence",
+    "url": "https://www.britannica.com/technology/artificial-intelligence",
+    "status": 403,
+    "finalUrl": "https://www.britannica.com/technology/artificial-intelligence"
+  },
+  {
+    "term": "AI system",
+    "url": "https://www.pearson.com/us/higher-education/program/Nilsson-Artificial-Intelligence-A-Modern-Approach-3rd-Edition/PGMP.html",
+    "status": 200,
+    "finalUrl": "https://www.pearson.com/en-us/search/Shop?aq=Nilsson%20Artificial-Intelligence-A-Modern-Approach-3rd-Edition"
+  },
+  {
+    "term": "Algorithm",
+    "url": "https://mitpress.mit.edu/books/introduction-to-algorithms",
+    "status": 404,
+    "finalUrl": "https://mitpress.mit.edu/books/introduction-to-algorithms"
+  },
+  {
+    "term": "Model",
+    "url": "https://www.pearson.com/us/higher-education/program/Nilsson-Artificial-Intelligence-A-Modern-Approach-3rd-Edition/PGMP.html",
+    "status": 200,
+    "finalUrl": "https://www.pearson.com/en-us/search/Shop?aq=Nilsson%20Artificial-Intelligence-A-Modern-Approach-3rd-Edition"
+  },
+  {
+    "term": "Data",
+    "url": "https://www.encyclopedia.com/science-and-technology/encyclopedias-almanacs-transcripts-and-maps/data",
+    "status": 404,
+    "finalUrl": "https://www.encyclopedia.com/404"
+  },
+  {
+    "term": "Training",
+    "url": "https://www.pearson.com/us/higher-education/program/Nilsson-Artificial-Intelligence-A-Modern-Approach/9780136042544.html",
+    "status": 200,
+    "finalUrl": "https://www.pearson.com/en-us/search/Shop?aq=Nilsson%20Artificial-Intelligence-A-Modern-Approach"
+  },
+  {
+    "term": "Inference",
+    "url": "https://developers.google.com/machine-learning/crash-course/what-is-machine-learning",
+    "status": 404,
+    "finalUrl": "https://developers.google.com/machine-learning/crash-course/what-is-machine-learning"
+  },
+  {
+    "term": "Prediction",
+    "url": "https://www.cs.cmu.edu/~avrim/451-f09/lectures/lect11.pdf",
+    "status": 404,
+    "finalUrl": "https://www.cs.cmu.edu/~avrim/451-f09/lectures/lect11.pdf"
+  },
+  {
+    "term": "Automation",
+    "url": "https://www.utoronto.ca/automate-the-future-of-work",
+    "status": 404,
+    "finalUrl": "https://www.utoronto.ca/automate-the-future-of-work"
+  },
+  {
+    "term": "Machine learning",
+    "url": "https://www.cs.cmu.edu/~tom/MLbook.html",
+    "status": 404,
+    "finalUrl": "https://www.cs.cmu.edu/~tom/MLbook.html"
+  },
+  {
+    "term": "Deep learning",
+    "url": "https://www.deeplearningbook.org",
+    "status": 200,
+    "finalUrl": "https://www.deeplearningbook.org/"
+  },
+  {
+    "term": "Neural network",
+    "url": "https://neuralnetworks.org/2026-12-17",
+    "status": 0,
+    "error": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  {
+    "term": "Supervised learning",
+    "url": "https://www.cs.cmu.edu/~tom/10704/lectures/lecture1.pdf",
+    "status": 404,
+    "finalUrl": "https://www.cs.cmu.edu/~tom/10704/lectures/lecture1.pdf"
+  },
+  {
+    "term": "Unsupervised learning",
+    "url": "https://www.cs.cmu.edu/~tom/10704/lectures/lecture1.pdf",
+    "status": 404,
+    "finalUrl": "https://www.cs.cmu.edu/~tom/10704/lectures/lecture1.pdf"
+  },
+  {
+    "term": "Reinforcement learning",
+    "url": "https://www.cs.ualberta.ca/~sutton/book/the-book.html",
+    "status": 404,
+    "finalUrl": "https://apps.ualberta.ca/directory/person/sutton/book/the-book.html"
+  },
+  {
+    "term": "Classification",
+    "url": "https://www.cs.toronto.edu/~urtasun/courses/2020spring/notes/ML_intro.pdf",
+    "status": 404,
+    "finalUrl": "https://www.cs.toronto.edu/~urtasun/courses/2020spring/notes/ML_intro.pdf"
+  },
+  {
+    "term": "Regression",
+    "url": "https://www.statlearning.com/",
+    "status": 200,
+    "finalUrl": "https://www.statlearning.com/"
+  },
+  {
+    "term": "Computer vision",
+    "url": "https://www.elsevier.com/books/computer-vision-principles-algorithms-and-applications/1185511212",
+    "status": 404,
+    "finalUrl": "https://www.elsevier.com/books/computer-vision-principles-algorithms-and-applications/1185511212"
+  },
+  {
+    "term": "Natural language processing",
+    "url": "https://en.wikipedia.org/wiki/Natural_language_processing",
+    "status": 200,
+    "finalUrl": "https://en.wikipedia.org/wiki/Natural_language_processing"
+  },
+  {
+    "term": "AI product",
+    "url": "https://www.pearson.com/us/higher-education/program/Nilsson-Artificial-Intelligence-A-Modern-Approach/9780136042544.html",
+    "status": 200,
+    "finalUrl": "https://www.pearson.com/en-us/search/Shop?aq=Nilsson%20Artificial-Intelligence-A-Modern-Approach"
+  }
+]

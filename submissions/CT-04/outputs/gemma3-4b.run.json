@@ -1,0 +1,148 @@
+{
+  "model": "gemma3:4b",
+  "taskId": "LEX-01",
+  "wallMs": 87662,
+  "requests": [
+    {
+      "term": "Artificial intelligence",
+      "ms": 5804,
+      "tokens": 202,
+      "tokPerSec": 50.4,
+      "parsed": true
+    },
+    {
+      "term": "AI system",
+      "ms": 4617,
+      "tokens": 222,
+      "tokPerSec": 50.6,
+      "parsed": true
+    },
+    {
+      "term": "Algorithm",
+      "ms": 3858,
+      "tokens": 184,
+      "tokPerSec": 50.7,
+      "parsed": true
+    },
+    {
+      "term": "Model",
+      "ms": 4307,
+      "tokens": 207,
+      "tokPerSec": 50.7,
+      "parsed": true
+    },
+    {
+      "term": "Data",
+      "ms": 4259,
+      "tokens": 207,
+      "tokPerSec": 51.3,
+      "parsed": true
+    },
+    {
+      "term": "Training",
+      "ms": 4246,
+      "tokens": 203,
+      "tokPerSec": 50.5,
+      "parsed": true
+    },
+    {
+      "term": "Inference",
+      "ms": 4623,
+      "tokens": 224,
+      "tokPerSec": 51,
+      "parsed": true
+    },
+    {
+      "term": "Prediction",
+      "ms": 4327,
+      "tokens": 210,
+      "tokPerSec": 51.3,
+      "parsed": true
+    },
+    {
+      "term": "Automation",
+      "ms": 3943,
+      "tokens": 190,
+      "tokPerSec": 51.1,
+      "parsed": true
+    },
+    {
+      "term": "Machine learning",
+      "ms": 4330,
+      "tokens": 209,
+      "tokPerSec": 51,
+      "parsed": true
+    },
+    {
+      "term": "Deep learning",
+      "ms": 4008,
+      "tokens": 192,
+      "tokPerSec": 50.8,
+      "parsed": true
+    },
+    {
+      "term": "Neural network",
+      "ms": 4169,
+      "tokens": 201,
+      "tokPerSec": 51,
+      "parsed": true
+    },
+    {
+      "term": "Supervised learning",
+      "ms": 4750,
+      "tokens": 229,
+      "tokPerSec": 50.6,
+      "parsed": true
+    },
+    {
+      "term": "Unsupervised learning",
+      "ms": 4391,
+      "tokens": 212,
+      "tokPerSec": 50.9,
+      "parsed": true
+    },
+    {
+      "term": "Reinforcement learning",
+      "ms": 4637,
+      "tokens": 225,
+      "tokPerSec": 51.1,
+      "parsed": true
+    },
+    {
+      "term": "Classification",
+      "ms": 4266,
+      "tokens": 204,
+      "tokPerSec": 50.5,
+      "parsed": true
+    },
+    {
+      "term": "Regression",
+      "ms": 4147,
+      "tokens": 200,
+      "tokPerSec": 51,
+      "parsed": true
+    },
+    {
+      "term": "Computer vision",
+      "ms": 4404,
+      "tokens": 213,
+      "tokPerSec": 51,
+      "parsed": true
+    },
+    {
+      "term": "Natural language processing",
+      "ms": 4348,
+      "tokens": 210,
+      "tokPerSec": 51,
+      "parsed": true
+    },
+    {
+      "term": "AI product",
+      "ms": 4225,
+      "tokens": 205,
+      "tokPerSec": 51.2,
+      "parsed": true
+    }
+  ],
+  "evalProblems": []
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "term": "Artificial intelligence",
+    "url": "https://www.britannica.com/technology/artificial-intelligence",
+    "status": 403,
+    "finalUrl": "https://www.britannica.com/technology/artificial-intelligence"
+  },
+  {
+    "term": "AI system",
+    "url": "https://www.britannica.com/technology/artificial-intelligence",
+    "status": 403,
+    "finalUrl": "https://www.britannica.com/technology/artificial-intelligence"
+  },
+  {
+    "term": "Algorithm",
+    "url": "https://en.wikipedia.org/wiki/Algorithm",
+    "status": 200,
+    "finalUrl": "https://en.wikipedia.org/wiki/Algorithm"
+  },
+  {
+    "term": "Model",
+    "url": "https://www.ibm.com/topics/machine-learning-model",
+    "status": 200,
+    "finalUrl": "https://www.ibm.com/think/topics"
+  },
+  {
+    "term": "Data",
+    "url": "https://www.ibm.com/topics/what-is-data",
+    "status": 200,
+    "finalUrl": "https://www.ibm.com/think/topics"
+  },
+  {
+    "term": "Training",
+    "url": "https://www.britannica.com/technology/artificial-intelligence",
+    "status": 403,
+    "finalUrl": "https://www.britannica.com/technology/artificial-intelligence"
+  },
+  {
+    "term": "Inference",
+    "url": "https://plato.stanford.edu/entries/inference/",
+    "status": 404,
+    "finalUrl": "https://plato.stanford.edu/entries/inference/"
+  },
+  {
+    "term": "Prediction",
+    "url": "https://en.wikipedia.org/wiki/Prediction",
+    "status": 200,
+    "finalUrl": "https://en.wikipedia.org/wiki/Prediction"
+  },
+  {
+    "term": "Automation",
+    "url": "https://www.merriam-webster.com/dictionary/automation",
+    "status": 200,
+    "finalUrl": "https://www.merriam-webster.com/dictionary/automation"
+  },
+  {
+    "term": "Machine Learning",
+    "url": "https://www.ibm.com/topics/machine-learning",
+    "status": 200,
+    "finalUrl": "https://www.ibm.com/think/topics/machine-learning"
+  },
+  {
+    "term": "Deep Learning",
+    "url": "https://en.wikipedia.org/wiki/Deep_learning",
+    "status": 200,
+    "finalUrl": "https://en.wikipedia.org/wiki/Deep_learning"
+  },
+  {
+    "term": "Neural Network",
+    "url": "https://www.britannica.com/technology/neural-network",
+    "status": 200,
+    "finalUrl": "https://www.britannica.com/technology/neural-network"
+  },
+  {
+    "term": "Supervised Learning",
+    "url": "https://www.nist.gov/statistics/glossary/terms/supervised-learning",
+    "status": 404,
+    "finalUrl": "https://www.nist.gov/statistics/glossary/terms/supervised-learning"
+  },
+  {
+    "term": "Unsupervised learning",
+    "url": "https://plato.stanford.edu/entries/unsupervised-learning/",
+    "status": 404,
+    "finalUrl": "https://plato.stanford.edu/entries/unsupervised-learning/"
+  },
+  {
+    "term": "Reinforcement learning",
+    "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+    "status": 200,
+    "finalUrl": "https://en.wikipedia.org/wiki/Reinforcement_learning"
+  },
+  {
+    "term": "Classification",
+    "url": "https://en.wikipedia.org/wiki/Classification",
+    "status": 200,
+    "finalUrl": "https://en.wikipedia.org/wiki/Classification"
+  },
+  {
+    "term": "Regression",
+    "url": "https://www.investopedia.com/terms/r/regressionanalysis.asp",
+    "status": 404,
+    "finalUrl": "https://www.investopedia.com/terms/r/regressionanalysis.asp"
+  },
+  {
+    "term": "Computer Vision",
+    "url": "https://en.wikipedia.org/wiki/Computer_vision",
+    "status": 200,
+    "finalUrl": "https://en.wikipedia.org/wiki/Computer_vision"
+  },
+  {
+    "term": "Natural Language Processing",
+    "url": "https://www.britannica.com/technology/natural-language-processing",
+    "status": 404,
+    "finalUrl": "https://www.britannica.com/technology/natural-language-processing"
+  },
+  {
+    "term": "AI product",
+    "url": "https://www.britannica.com/technology/artificial-intelligence",
+    "status": 403,
+    "finalUrl": "https://www.britannica.com/technology/artificial-intelligence"
+  }
+]

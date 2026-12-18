@@ -1,0 +1,342 @@
+[
+  {
+    "id": "artificial-intelligence",
+    "term": "Artificial intelligence",
+    "collection": "Start Here",
+    "definitionPlain": "Artificial intelligence refers to computer systems that can perform tasks normally requiring human intelligence. These systems learn from data and make decisions.",
+    "whyItMatters": "Understanding AI helps you recognize how it’s impacting many aspects of life, from recommendations you see online to how businesses operate.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A music streaming service uses AI to suggest songs you might like based on your listening history.",
+    "sources": [
+      {
+        "title": "Artificial Intelligence",
+        "url": "https://www.britannica.com/technology/artificial-intelligence",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "ai-system",
+    "term": "AI system",
+    "collection": "Start Here",
+    "definitionPlain": "An AI system is a computer program designed to perform a specific task. It uses data and algorithms to make decisions or predictions. These systems learn and improve over time.",
+    "whyItMatters": "Understanding AI systems helps you recognize how they are used in everyday life and how they might impact your work or community. It’s a basic building block for understanding more complex AI concepts.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A spam filter in your email is an AI system that learns to identify unwanted messages.",
+    "sources": [
+      {
+        "title": "Artificial Intelligence",
+        "url": "https://www.britannica.com/technology/artificial-intelligence",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "algorithm-start",
+    "term": "Algorithm",
+    "collection": "Start Here",
+    "definitionPlain": "An algorithm is a set of instructions. It tells a computer how to solve a problem. Steps are followed in a specific order.",
+    "whyItMatters": "Algorithms power many things you use daily. Understanding them helps you see how technology works.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "Google Maps uses an algorithm to find the fastest route.",
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Algorithm",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "model-ai",
+    "term": "Model",
+    "collection": "Start Here",
+    "definitionPlain": "A model is a computer program that learns patterns from data. It then uses these patterns to make predictions or decisions. Models can be simple or very complex.",
+    "whyItMatters": "Understanding models helps you understand how AI systems work. It’s a key step in evaluating their potential and limitations.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A model might predict whether an email is spam based on its content.",
+    "sources": [
+      {
+        "title": "What is a Machine Learning Model?",
+        "url": "https://www.ibm.com/topics/machine-learning-model",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "data-basics",
+    "term": "Data",
+    "collection": "Start Here",
+    "definitionPlain": "Data is information collected and stored. It can be numbers, text, images, or sounds. It’s raw facts before they are used to make decisions.",
+    "whyItMatters": "Understanding data helps you see how AI systems work and how they use information. It’s the foundation for many AI applications.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A weather station collects data on temperature, humidity, and wind speed.",
+    "sources": [
+      {
+        "title": "What is Data?",
+        "url": "https://www.ibm.com/topics/what-is-data",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "training",
+    "term": "Training",
+    "collection": "Start Here",
+    "definitionPlain": "Training is when an AI learns from data. It adjusts its internal settings to improve its performance on a specific task. This process uses labelled examples.",
+    "whyItMatters": "Understanding training helps you see how AI systems become good at what they do. It also shows you how data influences their results.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A chatbot is trained on thousands of customer service conversations to learn how to answer questions.",
+    "sources": [
+      {
+        "title": "Artificial Intelligence",
+        "url": "https://www.britannica.com/technology/artificial-intelligence",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "inference-101",
+    "term": "Inference",
+    "collection": "Start Here",
+    "definitionPlain": "Inference is when a computer system guesses something based on information it has. It’s like making a reasonable assumption. The system uses patterns to predict what might be true.",
+    "whyItMatters": "Understanding inference helps you see how AI makes decisions. It’s important for knowing if an AI’s answer is likely correct.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "If a system sees many pictures of cats, it can infer that a new picture with furry animals is probably a cat.",
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy - Inference",
+        "url": "https://plato.stanford.edu/entries/inference/",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "prediction-123",
+    "term": "Prediction",
+    "collection": "Start Here",
+    "definitionPlain": "Prediction is using data to estimate what will happen in the future. It’s about making an informed guess based on patterns. Models learn from past information to forecast outcomes.",
+    "whyItMatters": "Understanding predictions helps you see how AI is used to anticipate events, from weather forecasts to business trends. It’s important for making decisions.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A weather app predicts rain tomorrow based on current temperature and humidity data.",
+    "sources": [
+      {
+        "title": "Wikipedia - Prediction",
+        "url": "https://en.wikipedia.org/wiki/Prediction",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "automation-101",
+    "term": "Automation",
+    "collection": "Start Here",
+    "definitionPlain": "Automation uses technology to perform tasks automatically. It replaces repetitive work with machines or software. This can include simple actions or complex processes.",
+    "whyItMatters": "Automation can improve efficiency and reduce errors. It allows people to focus on more important work.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A factory robot can automatically weld car parts together.",
+    "sources": [
+      {
+        "title": "Automation",
+        "url": "https://www.merriam-webster.com/dictionary/automation",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "machine-learning",
+    "term": "Machine Learning",
+    "collection": "Start Here",
+    "definitionPlain": "Machine learning is when computers learn from data without being explicitly programmed. They find patterns and make predictions based on this data. It improves over time with more data.",
+    "whyItMatters": "It helps computers do tasks that would be difficult or impossible to program directly. This can improve efficiency and solve complex problems.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A spam filter learns to identify unwanted emails by analyzing messages that users mark as spam.",
+    "sources": [
+      {
+        "title": "What is Machine Learning?",
+        "url": "https://www.ibm.com/topics/machine-learning",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "deep-learning",
+    "term": "Deep Learning",
+    "collection": "Start Here",
+    "definitionPlain": "Deep learning uses artificial neural networks with many layers. These networks learn complex patterns from large amounts of data. It’s a type of machine learning.",
+    "whyItMatters": "It allows computers to recognize images and speech better. This improves many everyday applications.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A deep learning system can identify a cat in a photograph.",
+    "sources": [
+      {
+        "title": "Deep Learning",
+        "url": "https://en.wikipedia.org/wiki/Deep_learning",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "neural-network",
+    "term": "Neural Network",
+    "collection": "Start Here",
+    "definitionPlain": "A neural network is a computer system modeled after the human brain. It learns from data by adjusting connections between artificial ‘neurons’. These networks process information in layers.",
+    "whyItMatters": "Neural networks are used to recognize patterns. They can be used to identify objects in images or predict customer behavior.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A neural network might be used to identify cats in photographs.",
+    "sources": [
+      {
+        "title": "Neural Networks",
+        "url": "https://www.britannica.com/technology/neural-network",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "supervised-learning",
+    "term": "Supervised Learning",
+    "collection": "Start Here",
+    "definitionPlain": "Supervised learning trains a computer to recognize patterns using labeled data. The computer learns from examples where the correct answer is already known. It then predicts answers for new, similar data.",
+    "whyItMatters": "This is how many AI systems learn to identify objects in images or understand spoken words. It’s the basis for many practical AI applications.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A system might be trained on thousands of pictures of cats labeled ‘cat’ to learn to identify cats in new photos.",
+    "sources": [
+      {
+        "title": "Supervised Learning",
+        "url": "https://www.nist.gov/statistics/glossary/terms/supervised-learning",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "unsupervised-learning",
+    "term": "Unsupervised learning",
+    "collection": "Start Here",
+    "definitionPlain": "Unsupervised learning finds patterns in data without a teacher. The AI looks for similarities and differences on its own. It does not need labeled examples.",
+    "whyItMatters": "This helps discover hidden relationships in data. Businesses can use it to group customers or identify unusual activity.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A system might group online shoppers based on their purchase history without being told what each group represents.",
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy - Unsupervised Learning",
+        "url": "https://plato.stanford.edu/entries/unsupervised-learning/",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "reinforcement-learning",
+    "term": "Reinforcement learning",
+    "collection": "Start Here",
+    "definitionPlain": "Reinforcement learning is a way to teach computers to make decisions. It works by rewarding good actions and penalizing bad ones. The computer learns through trial and error.",
+    "whyItMatters": "This method is used to train robots and software to perform complex tasks. It’s helpful for systems that need to adapt to changing situations.",
+    "status": "emerging",
+    "editorialState": "draft",
+    "example": "A self-driving car learns to navigate traffic by getting rewarded for staying in its lane and penalized for crossing into another lane.",
+    "sources": [
+      {
+        "title": "Reinforcement Learning",
+        "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "classification",
+    "term": "Classification",
+    "collection": "Start Here",
+    "definitionPlain": "Classification is sorting data into groups based on shared characteristics. It helps computers understand and organize information. This process uses rules to assign items to categories.",
+    "whyItMatters": "It’s how AI systems learn to recognize things like faces or spam emails. Understanding classification helps you grasp how AI makes decisions.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A spam filter classifies emails as ‘spam’ or ‘not spam’ based on keywords and sender information.",
+    "sources": [
+      {
+        "title": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Classification",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "regression-analysis",
+    "term": "Regression",
+    "collection": "Start Here",
+    "definitionPlain": "Regression analysis finds patterns in data. It looks for relationships between variables. One variable predicts the value of another. This helps make predictions.",
+    "whyItMatters": "Understanding these relationships can help businesses make better decisions. For example, predicting sales based on advertising spend.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A company might use regression to see if more marketing dollars lead to higher sales.",
+    "sources": [
+      {
+        "title": "Regression Analysis",
+        "url": "https://www.investopedia.com/terms/r/regressionanalysis.asp",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "computer-vision",
+    "term": "Computer Vision",
+    "collection": "Start Here",
+    "definitionPlain": "Computer vision allows computers to ‘see’ and interpret images. It uses algorithms to identify objects and patterns in visual data. This is similar to how humans process what they see.",
+    "whyItMatters": "It’s used in many applications like self-driving cars and quality control in factories. Understanding images helps solve real-world problems.",
+    "status": "emerging",
+    "editorialState": "draft",
+    "example": "A system might identify defects in a manufactured product by analyzing images from a camera.",
+    "sources": [
+      {
+        "title": "Computer Vision",
+        "url": "https://en.wikipedia.org/wiki/Computer_vision",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "natural-language-processing",
+    "term": "Natural Language Processing",
+    "collection": "Start Here",
+    "definitionPlain": "Natural language processing helps computers understand and respond to human language. It analyzes text and speech to find meaning. This includes tasks like translation and summarization.",
+    "whyItMatters": "It allows computers to interact with us more naturally. This is used in chatbots and voice assistants.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A search engine uses natural language processing to understand what you are looking for when you type a question.",
+    "sources": [
+      {
+        "title": "Natural Language Processing",
+        "url": "https://www.britannica.com/technology/natural-language-processing",
+        "accessed": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "ai-product",
+    "term": "AI product",
+    "collection": "Start Here",
+    "definitionPlain": "An AI product uses artificial intelligence to perform a specific task. It’s software or a service that includes AI technology. ",
+    "whyItMatters": "Understanding what makes a product an ‘AI product’ helps you assess its capabilities and limitations. It’s important for making informed decisions about using or developing these tools.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A chatbot on a website uses AI to answer customer questions.",
+    "sources": [
+      {
+        "title": "Artificial Intelligence",
+        "url": "https://www.britannica.com/technology/artificial-intelligence",
+        "accessed": "2026-12-17"
+      }
+    ]
+  }
+]
